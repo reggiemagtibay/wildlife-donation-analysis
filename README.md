@@ -5,7 +5,7 @@
 ---
 
 ## 📌 Overview
-This project analyzes donation data from a wildlife conservation organization to understand the key drivers of fundraising performance.
+This project analyzes synthetic donation data for a fictional wildlife charity to explore the key drivers of fundraising performance. The donors are not real people, and the results do not describe an actual organization.
 
 The analysis focuses on donor segmentation, campaign effectiveness, acquisition channels, and time-based trends to uncover actionable insights for improving revenue stability and growth.
 
@@ -37,9 +37,9 @@ Without these insights, fundraising decisions remain reactive and limit growth p
 
 ## 🧠 Key Insights
 
-- Older donors (ages 50–65) contribute the highest total and average donation values, indicating a concentration of financial capacity in this segment :contentReference[oaicite:1]{index=1}  
-- One-time donations dominate, highlighting reliance on irregular revenue streams and limited adoption of recurring giving :contentReference[oaicite:2]{index=2}  
-- Word-of-mouth and online advertising are the most effective acquisition channels, driving the highest donation values :contentReference[oaicite:3]{index=3}  
+- Older donors (ages 50–65) contribute the highest total and average donation values, indicating a concentration of financial capacity in this segment  
+- One-time donations dominate, highlighting reliance on irregular revenue streams and limited adoption of recurring giving  
+- Word-of-mouth and online advertising are the most effective acquisition channels, driving the highest donation values  
 - Campaign contributions are relatively balanced, suggesting diversification but no clear high-performing campaign  
 - Newsletter engagement shows minimal impact on donation behavior, indicating ineffective conversion strategies  
 - Donation trends remain stable with limited growth, suggesting strong retention but weak expansion  
